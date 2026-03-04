@@ -1,0 +1,18 @@
+[
+  { "id": "orchestrator", "number": "00", "name": "Orchestrator", "tier": "orchestrator", "funnelPath": "Coordination", "priorityTier": 1 },
+  { "id": "reddit", "number": "01", "name": "Reddit", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 1 },
+  { "id": "quora", "number": "02", "name": "Quora", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 1 },
+  { "id": "seo", "number": "03", "name": "SEO", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 1 },
+  { "id": "email-nurture", "number": "04", "name": "Email & Nurture", "tier": "growth", "funnelPath": "Signups → Activations → Upgrades", "priorityTier": 1 },
+  { "id": "instagram", "number": "05", "name": "Instagram", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 2 },
+  { "id": "linkedin", "number": "06", "name": "LinkedIn", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 2 },
+  { "id": "tiktok", "number": "07", "name": "TikTok", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 2 },
+  { "id": "x-twitter", "number": "08", "name": "X / Twitter", "tier": "channel", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 2 },
+  { "id": "llm-seo", "number": "09", "name": "LLM SEO", "tier": "intelligence", "funnelPath": "Discoverability", "priorityTier": 2 },
+  { "id": "community", "number": "10", "name": "Community & Partnerships", "tier": "growth", "funnelPath": "Campus → Signups", "priorityTier": 2 },
+  { "id": "paid-ads", "number": "11", "name": "Paid Ads", "tier": "growth", "funnelPath": "Impressions → Clicks → Signups", "priorityTier": 3 },
+  { "id": "analytics", "number": "12", "name": "Analytics", "tier": "measurement", "funnelPath": "Reporting", "priorityTier": 1 },
+  { "id": "market-research", "number": "13", "name": "Market Research", "tier": "intelligence", "funnelPath": "Insights", "priorityTier": 3 },
+  { "id": "reputation", "number": "14", "name": "Reputation Monitoring", "tier": "intelligence", "funnelPath": "Brand", "priorityTier": 3 },
+  { "id": "mass-outreach", "number": "15", "name": "Mass Outreach", "tier": "growth", "funnelPath": "Outreach → Signups", "priorityTier": 3 }
+]

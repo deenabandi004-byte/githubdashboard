@@ -1,0 +1,12 @@
+{
+  "currentFocusTier": 1,
+  "tierDescriptions": {
+    "1": "Reddit, Quora, SEO, Email & Nurture, Analytics — core acquisition channels",
+    "2": "Instagram, LinkedIn, TikTok, X/Twitter, LLM SEO, Community — expansion channels",
+    "3": "Paid Ads, Market Research, Reputation, Mass Outreach — scale channels",
+    "4": "Future channels — not yet active"
+  },
+  "tier1_priority": ["reddit", "quora", "seo", "email-nurture", "analytics", "orchestrator"],
+  "tier2_priority": ["instagram", "linkedin", "tiktok", "x-twitter", "llm-seo", "community"],
+  "tier3_priority": ["paid-ads", "market-research", "reputation", "mass-outreach"]
+}
